@@ -469,6 +469,22 @@
     },
     {
         "ranks": [
+            "Banners"
+        ],
+        "users": [
+            "Lunar Ranni"
+        ],
+        "groups": [
+            "Banners"
+        ],
+        "custom_indexes": {
+            "1": [
+                "Lunar Ranni"
+            ]
+        }
+    },
+    {
+        "ranks": [
             "VIP"
         ],
         "users": [
@@ -532,6 +548,7 @@
             "LucidMimic",
             "Luke-KV",
             "Lumia _",
+            "Lunar Ranni",
             "MHRx3a",
             "Makoto Sawatari",
             "Masha Chan TH",
