@@ -1,0 +1,39 @@
+{
+  "v": 1,
+  "updated": "2026-12-28",
+  "count": 4,
+  "songs": [
+    {
+      "id": "local:do_it",
+      "t": "Do It",
+      "bpm": 108,
+      "b": 95,
+      "f": "do_it.json",
+      "c": 1
+    },
+    {
+      "id": "local:girls",
+      "t": "Girls",
+      "bpm": 129,
+      "b": 257,
+      "f": "girls.json",
+      "c": 1
+    },
+    {
+      "id": "local:hunger",
+      "t": "Hunger",
+      "bpm": 107,
+      "b": 874,
+      "f": "hunger.json",
+      "c": 1
+    },
+    {
+      "id": "local:monster_girls",
+      "t": "MONSTER GIRLS",
+      "bpm": 130,
+      "b": 659,
+      "f": "monster_girls.json",
+      "c": 1
+    }
+  ]
+}
